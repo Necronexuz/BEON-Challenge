@@ -1,0 +1,25 @@
+{
+  "name": "beon-challenge",
+  "version": "1.0.0",
+  "description": "This contains the Automation Challenge for the interview on the 22 of December",
+  "main": "index.js",
+  "scripts": {
+    "cy:open:mob": "cypress open --e2e --browser=chrome --env device=mob",
+    "cy:open:web": "cypress open --e2e --browser=chrome --env device=web",
+    "cy:run:mob": "cypress run --browser=chrome --env device=mob",
+    "cy:run:web": "cypress run --env device=web"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Necronexuz/BEON-Challenge.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Necronexuz/BEON-Challenge/issues"
+  },
+  "homepage": "https://github.com/Necronexuz/BEON-Challenge#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
