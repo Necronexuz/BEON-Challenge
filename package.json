@@ -7,7 +7,12 @@
     "cy:open:mob": "cypress open --e2e --browser=chrome --env device=mob",
     "cy:open:web": "cypress open --e2e --browser=chrome --env device=web",
     "cy:run:mob": "cypress run --browser=chrome --env device=mob",
-    "cy:run:web": "cypress run --env device=web"
+    "cy:run:web": "cypress run --env device=web",
+
+    "allure:clean": "npx rimraf allure-results allure-report",
+    "allure:generate": "npx allure generate ./allure-results",
+    "allure:open": "npx allure open ./allure-report",
+    "test:allure": "npm run allure:clean && npm run cy:run:web && npm run allure:generate && npm run allure:open"
   },
   "repository": {
     "type": "git",
@@ -20,6 +25,7 @@
   },
   "homepage": "https://github.com/Necronexuz/BEON-Challenge#readme",
   "devDependencies": {
+    "allure-cypress": "^3.17.0",
     "cypress": "^16.7.0"
   }
 }

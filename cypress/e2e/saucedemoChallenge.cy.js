@@ -13,7 +13,7 @@ describe('UI Challenge flow for BEON Tech: saucedemo.com', () => {
   const cartPage = new CartPage()
   const checkoutPage = new CheckoutPage()
 
-  it('Login : Successful Login to Swag Labs', () => {
+  it('Create Order and Complete order', () => {
     cy.env(['uiUser','uiPass']).then(({uiUser,uiPass}) => {
       cy.fixture('checkout').then((checkout) => {
         Logger.step('Login to SauceDome')

@@ -15,6 +15,7 @@
 
 // Import commands.js using ES2015 syntax:
 import './commands'
+import 'allure-cypress'
 
 // Ignore uncaught exceptions from the external demo application
 Cypress.on('uncaught:exception', () => false)

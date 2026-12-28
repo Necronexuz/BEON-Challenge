@@ -1,4 +1,5 @@
 const { defineConfig } = require("cypress");
+const {allureCypress} = require("allure-cypress/reporter");
 
 module.exports = defineConfig({
   expose:{
@@ -20,6 +21,9 @@ module.exports = defineConfig({
   e2e: {
     baseUrl: 'https://www.saucedemo.com',
     setupNodeEvents: function (on, config) {
+      allureCypress(on, config, {
+        resultsDir: "allure-results",
+      })
       switch (config.env.device) {
         case 'mob':
           config.viewportWidth = 360
